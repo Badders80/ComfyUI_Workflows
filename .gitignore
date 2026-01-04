@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Output files
+output/
+*.mp4
+*.png
+*.jpg
+*.avi
+
+# Environment
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+temp/
+scratch/
